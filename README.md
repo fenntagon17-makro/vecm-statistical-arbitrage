@@ -297,7 +297,3 @@ python services/subscriber.py
 | Number of Trades | 98 |
 
 ---
-
-## Disclaimer
-
-This project is intended for educational purposes only and does not constitute financial or investment advice.
